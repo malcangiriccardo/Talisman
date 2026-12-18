@@ -20,9 +20,75 @@ namespace Talisman
             InitializeComponent();
         }
 
-        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        private void cmb_classe_SelectedIndexChanged(object sender, EventArgs e)
         {
-            
+            int[] scelte = new int[dati_condivisi.n_giocatori];
+            switch (cmb_classe.SelectedIndex)
+            {
+                case 0:
+                    for (int=j; i <= dati_condivisi.n_giocatori; i++)
+                    {
+
+                    }
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 1:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 2:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 3:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 4:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 5:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 6:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 7:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 8:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 9:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 10:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+
+                case 11:
+                    scelte[i] = cmb_classe.SelectedIndex;
+                    dati_condivisi.giocatori[i].classe = cmb_classe.Text;
+                    break;
+            }
         }
 
         private void btn_prossimo_Click(object sender, EventArgs e)

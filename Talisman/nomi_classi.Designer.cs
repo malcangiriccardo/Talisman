@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.cmb_classe = new System.Windows.Forms.ComboBox();
             this.lbl_giocatore = new System.Windows.Forms.Label();
             this.btn_prossimo = new System.Windows.Forms.Button();
             this.txt_nome = new System.Windows.Forms.TextBox();
@@ -44,14 +44,28 @@
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
-            // comboBox1
+            // cmb_classe
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(80, 87);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(121, 21);
-            this.comboBox1.TabIndex = 1;
-            this.comboBox1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
+            this.cmb_classe.FormattingEnabled = true;
+            this.cmb_classe.Items.AddRange(new object[] {
+            "Assassino ",
+            "Elfo",
+            "Ghoul   ",
+            "Guerriera ",
+            "Ladro",
+            "Maga    ",
+            "Mago",
+            "Monaco",
+            "Nano ",
+            "Profetessa",
+            "Sacerdote ",
+            "Troll   "});
+            this.cmb_classe.Location = new System.Drawing.Point(80, 87);
+            this.cmb_classe.Name = "cmb_classe";
+            this.cmb_classe.Size = new System.Drawing.Size(121, 21);
+            this.cmb_classe.TabIndex = 1;
+            this.cmb_classe.Text = "Scegli personaggio";
+            this.cmb_classe.SelectedIndexChanged += new System.EventHandler(this.cmb_classe_SelectedIndexChanged);
             // 
             // lbl_giocatore
             // 
@@ -88,7 +102,7 @@
             this.Controls.Add(this.txt_nome);
             this.Controls.Add(this.btn_prossimo);
             this.Controls.Add(this.lbl_giocatore);
-            this.Controls.Add(this.comboBox1);
+            this.Controls.Add(this.cmb_classe);
             this.Controls.Add(this.pictureBox1);
             this.Name = "nomi_classi";
             this.Text = "nomi_classi";
@@ -101,7 +115,7 @@
         #endregion
 
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.ComboBox cmb_classe;
         private System.Windows.Forms.Label lbl_giocatore;
         private System.Windows.Forms.Button btn_prossimo;
         private System.Windows.Forms.TextBox txt_nome;
